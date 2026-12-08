@@ -54,7 +54,7 @@
     "webpack": "^5.91.0"
   },
   "dependencies": {
-    "axe-core": "^4.9.1"
+    "axe-core": "^4.14.1"
   },
   "peerDependencies": {
     "chai": "*"
